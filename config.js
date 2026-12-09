@@ -3,7 +3,7 @@
    ============================================================ */
 window.INVITE = {
   // Time of the date. Leave as "[add a time]" until you decide, e.g. "2:30 PM"
-  TIME: "[add a time]",
+  TIME: "17:30",
 
   // Your WhatsApp number in international format, digits only.
   // South Africa example: 076 123 4567  ->  "27761234567"  (drop the 0, add 27, no + or spaces)
